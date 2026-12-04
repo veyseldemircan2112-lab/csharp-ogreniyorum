@@ -7,6 +7,7 @@ C# ve .NET öğrenme sürecimde yaptığım alıştırmalar. Her klasör ayrı b
 - DateTime
 - String metotları
 - Operatörler
+- Koşullu ifadeler
 
 ## Kullandığım araçlar
 - C# / .NET
