@@ -8,6 +8,7 @@ C# ve .NET öğrenme sürecimde yaptığım alıştırmalar. Her klasör ayrı b
 - String metotları
 - Operatörler
 - Koşullu ifadeler
+- Döngüler
 
 ## Kullandığım araçlar
 - C# / .NET
